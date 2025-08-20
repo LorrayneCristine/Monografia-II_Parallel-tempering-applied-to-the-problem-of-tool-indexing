@@ -9,7 +9,7 @@ A API original de PT utilizada como base está disponível em: **https://github.
 
 ## 📂 Instâncias
 
-As instâncias ficam em `instances/` e **não** contêm “sequências de operações”. Cada arquivo de instância fornece:
+As instâncias ficam em `instances/`. Cada arquivo de instância fornece:
 
 - **número de ferramentas** \(n_f\),
 - **número de slots** \(C\),
